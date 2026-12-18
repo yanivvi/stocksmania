@@ -12370,3 +12370,109 @@
 {"ts": "2026-12-17T10:46:31Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 503}
 {"ts": "2026-12-17T10:46:33Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 474}
 {"ts": "2026-12-17T10:46:33Z", "symbol": "DASH", "provider": "Yahoo Finance", "ok": true, "ms": 119}
+{"ts": "2026-12-18T10:18:39Z", "symbol": "NVDA", "provider": "Tiingo", "ok": true, "ms": 140}
+{"ts": "2026-12-18T10:18:40Z", "symbol": "AMD", "provider": "Tiingo", "ok": true, "ms": 85}
+{"ts": "2026-12-18T10:18:40Z", "symbol": "INTC", "provider": "Tiingo", "ok": true, "ms": 78}
+{"ts": "2026-12-18T10:18:41Z", "symbol": "AAPL", "provider": "Tiingo", "ok": true, "ms": 95}
+{"ts": "2026-12-18T10:18:41Z", "symbol": "MSFT", "provider": "Tiingo", "ok": true, "ms": 82}
+{"ts": "2026-12-18T10:18:41Z", "symbol": "GOOGL", "provider": "Tiingo", "ok": true, "ms": 63}
+{"ts": "2026-12-18T10:18:42Z", "symbol": "AMZN", "provider": "Tiingo", "ok": true, "ms": 85}
+{"ts": "2026-12-18T10:18:42Z", "symbol": "META", "provider": "Tiingo", "ok": true, "ms": 83}
+{"ts": "2026-12-18T10:18:43Z", "symbol": "TSLA", "provider": "Tiingo", "ok": true, "ms": 97}
+{"ts": "2026-12-18T10:18:43Z", "symbol": "JPM", "provider": "Tiingo", "ok": true, "ms": 89}
+{"ts": "2026-12-18T10:18:43Z", "symbol": "V", "provider": "Tiingo", "ok": true, "ms": 85}
+{"ts": "2026-12-18T10:18:44Z", "symbol": "COIN", "provider": "Tiingo", "ok": true, "ms": 80}
+{"ts": "2026-12-18T10:18:44Z", "symbol": "KO", "provider": "Tiingo", "ok": true, "ms": 88}
+{"ts": "2026-12-18T10:18:45Z", "symbol": "COST", "provider": "Tiingo", "ok": true, "ms": 102}
+{"ts": "2026-12-18T10:18:45Z", "symbol": "NFLX", "provider": "Tiingo", "ok": true, "ms": 90}
+{"ts": "2026-12-18T10:18:45Z", "symbol": "SPOT", "provider": "Tiingo", "ok": true, "ms": 58}
+{"ts": "2026-12-18T10:18:46Z", "symbol": "BA", "provider": "Tiingo", "ok": true, "ms": 90}
+{"ts": "2026-12-18T10:18:46Z", "symbol": "LLY", "provider": "Tiingo", "ok": true, "ms": 98}
+{"ts": "2026-12-18T10:18:47Z", "symbol": "NVO", "provider": "Tiingo", "ok": true, "ms": 97}
+{"ts": "2026-12-18T10:18:47Z", "symbol": "PLTR", "provider": "Tiingo", "ok": true, "ms": 75}
+{"ts": "2026-12-18T10:18:47Z", "symbol": "CRM", "provider": "Tiingo", "ok": true, "ms": 81}
+{"ts": "2026-12-18T10:18:48Z", "symbol": "CRWD", "provider": "Tiingo", "ok": true, "ms": 85}
+{"ts": "2026-12-18T10:18:48Z", "symbol": "PANW", "provider": "Tiingo", "ok": true, "ms": 81}
+{"ts": "2026-12-18T10:18:49Z", "symbol": "MARA", "provider": "Tiingo", "ok": true, "ms": 82}
+{"ts": "2026-12-18T10:18:49Z", "symbol": "TKO", "provider": "Tiingo", "ok": true, "ms": 80}
+{"ts": "2026-12-18T10:18:49Z", "symbol": "LMT", "provider": "Tiingo", "ok": true, "ms": 95}
+{"ts": "2026-12-18T10:18:50Z", "symbol": "RTX", "provider": "Tiingo", "ok": true, "ms": 86}
+{"ts": "2026-12-18T10:18:50Z", "symbol": "KTOS", "provider": "Tiingo", "ok": true, "ms": 62}
+{"ts": "2026-12-18T10:18:50Z", "symbol": "NOC", "provider": "Tiingo", "ok": true, "ms": 66}
+{"ts": "2026-12-18T10:18:51Z", "symbol": "GD", "provider": "Tiingo", "ok": true, "ms": 92}
+{"ts": "2026-12-18T10:18:51Z", "symbol": "AVGO", "provider": "Tiingo", "ok": true, "ms": 60}
+{"ts": "2026-12-18T10:18:52Z", "symbol": "ORCL", "provider": "Tiingo", "ok": true, "ms": 97}
+{"ts": "2026-12-18T10:18:52Z", "symbol": "NOW", "provider": "Tiingo", "ok": true, "ms": 81}
+{"ts": "2026-12-18T10:18:53Z", "symbol": "ANET", "provider": "Tiingo", "ok": true, "ms": 79}
+{"ts": "2026-12-18T10:18:53Z", "symbol": "WDC", "provider": "Tiingo", "ok": true, "ms": 89}
+{"ts": "2026-12-18T10:18:53Z", "symbol": "FLY", "provider": "Tiingo", "ok": true, "ms": 73}
+{"ts": "2026-12-18T10:18:54Z", "symbol": "F", "provider": "Tiingo", "ok": true, "ms": 110}
+{"ts": "2026-12-18T10:18:54Z", "symbol": "GM", "provider": "Tiingo", "ok": true, "ms": 78}
+{"ts": "2026-12-18T10:18:55Z", "symbol": "ARM", "provider": "Tiingo", "ok": true, "ms": 84}
+{"ts": "2026-12-18T10:18:55Z", "symbol": "DDOG", "provider": "Tiingo", "ok": true, "ms": 76}
+{"ts": "2026-12-18T10:18:55Z", "symbol": "ESLT", "provider": "Tiingo", "ok": true, "ms": 95}
+{"ts": "2026-12-18T10:18:56Z", "symbol": "NVTS", "provider": "Tiingo", "ok": true, "ms": 61}
+{"ts": "2026-12-18T10:18:56Z", "symbol": "OKTA", "provider": "Tiingo", "ok": true, "ms": 90}
+{"ts": "2026-12-18T10:18:57Z", "symbol": "PLD", "provider": "Tiingo", "ok": true, "ms": 85}
+{"ts": "2026-12-18T10:18:57Z", "symbol": "WELL", "provider": "Tiingo", "ok": true, "ms": 88}
+{"ts": "2026-12-18T10:18:57Z", "symbol": "SPCX", "provider": "Tiingo", "ok": true, "ms": 60}
+{"ts": "2026-12-18T10:18:58Z", "symbol": "IREN", "provider": "Tiingo", "ok": true, "ms": 86}
+{"ts": "2026-12-18T10:18:58Z", "symbol": "MU", "provider": "Tiingo", "ok": true, "ms": 88}
+{"ts": "2026-12-18T10:18:58Z", "symbol": "SNDK", "provider": "Tiingo", "ok": true, "ms": 74}
+{"ts": "2026-12-18T10:18:59Z", "symbol": "VRT", "provider": "Tiingo", "ok": true, "ms": 91}
+{"ts": "2026-12-18T10:18:59Z", "symbol": "SMCI", "provider": "Tiingo", "ok": false, "ms": 54}
+{"ts": "2026-12-18T10:19:00Z", "symbol": "SMCI", "provider": "Stooq", "ok": false, "ms": 434}
+{"ts": "2026-12-18T10:19:01Z", "symbol": "SMCI", "provider": "Stooq", "ok": false, "ms": 412}
+{"ts": "2026-12-18T10:19:02Z", "symbol": "SMCI", "provider": "Yahoo Finance", "ok": true, "ms": 553}
+{"ts": "2026-12-18T10:19:02Z", "symbol": "ALAB", "provider": "Tiingo", "ok": false, "ms": 57}
+{"ts": "2026-12-18T10:19:03Z", "symbol": "ALAB", "provider": "Stooq", "ok": false, "ms": 415}
+{"ts": "2026-12-18T10:19:04Z", "symbol": "ALAB", "provider": "Stooq", "ok": false, "ms": 407}
+{"ts": "2026-12-18T10:19:04Z", "symbol": "ALAB", "provider": "Yahoo Finance", "ok": true, "ms": 178}
+{"ts": "2026-12-18T10:19:05Z", "symbol": "CRDO", "provider": "Tiingo", "ok": false, "ms": 45}
+{"ts": "2026-12-18T10:19:05Z", "symbol": "CRDO", "provider": "Stooq", "ok": false, "ms": 379}
+{"ts": "2026-12-18T10:19:07Z", "symbol": "CRDO", "provider": "Stooq", "ok": false, "ms": 408}
+{"ts": "2026-12-18T10:19:07Z", "symbol": "CRDO", "provider": "Yahoo Finance", "ok": true, "ms": 143}
+{"ts": "2026-12-18T10:19:07Z", "symbol": "MRVL", "provider": "Tiingo", "ok": false, "ms": 52}
+{"ts": "2026-12-18T10:19:08Z", "symbol": "MRVL", "provider": "Stooq", "ok": false, "ms": 309}
+{"ts": "2026-12-18T10:19:09Z", "symbol": "MRVL", "provider": "Stooq", "ok": false, "ms": 391}
+{"ts": "2026-12-18T10:19:10Z", "symbol": "MRVL", "provider": "Yahoo Finance", "ok": true, "ms": 167}
+{"ts": "2026-12-18T10:19:10Z", "symbol": "ON", "provider": "Tiingo", "ok": false, "ms": 50}
+{"ts": "2026-12-18T10:19:11Z", "symbol": "ON", "provider": "Stooq", "ok": false, "ms": 390}
+{"ts": "2026-12-18T10:19:12Z", "symbol": "ON", "provider": "Stooq", "ok": false, "ms": 422}
+{"ts": "2026-12-18T10:19:12Z", "symbol": "ON", "provider": "Yahoo Finance", "ok": true, "ms": 145}
+{"ts": "2026-12-18T10:19:12Z", "symbol": "TSM", "provider": "Tiingo", "ok": false, "ms": 49}
+{"ts": "2026-12-18T10:19:13Z", "symbol": "TSM", "provider": "Stooq", "ok": false, "ms": 283}
+{"ts": "2026-12-18T10:19:14Z", "symbol": "TSM", "provider": "Stooq", "ok": false, "ms": 284}
+{"ts": "2026-12-18T10:19:15Z", "symbol": "TSM", "provider": "Yahoo Finance", "ok": true, "ms": 172}
+{"ts": "2026-12-18T10:19:15Z", "symbol": "TXN", "provider": "Tiingo", "ok": false, "ms": 49}
+{"ts": "2026-12-18T10:19:16Z", "symbol": "TXN", "provider": "Stooq", "ok": false, "ms": 399}
+{"ts": "2026-12-18T10:19:17Z", "symbol": "TXN", "provider": "Stooq", "ok": false, "ms": 284}
+{"ts": "2026-12-18T10:19:17Z", "symbol": "TXN", "provider": "Yahoo Finance", "ok": true, "ms": 231}
+{"ts": "2026-12-18T10:19:18Z", "symbol": "CHKP", "provider": "Tiingo", "ok": false, "ms": 49}
+{"ts": "2026-12-18T10:19:18Z", "symbol": "CHKP", "provider": "Stooq", "ok": false, "ms": 428}
+{"ts": "2026-12-18T10:19:20Z", "symbol": "CHKP", "provider": "Stooq", "ok": false, "ms": 284}
+{"ts": "2026-12-18T10:19:20Z", "symbol": "CHKP", "provider": "Yahoo Finance", "ok": true, "ms": 144}
+{"ts": "2026-12-18T10:19:20Z", "symbol": "CLBT", "provider": "Tiingo", "ok": false, "ms": 57}
+{"ts": "2026-12-18T10:19:21Z", "symbol": "CLBT", "provider": "Stooq", "ok": false, "ms": 448}
+{"ts": "2026-12-18T10:19:22Z", "symbol": "CLBT", "provider": "Stooq", "ok": false, "ms": 417}
+{"ts": "2026-12-18T10:19:23Z", "symbol": "CLBT", "provider": "Yahoo Finance", "ok": true, "ms": 195}
+{"ts": "2026-12-18T10:19:23Z", "symbol": "MBLY", "provider": "Tiingo", "ok": false, "ms": 54}
+{"ts": "2026-12-18T10:19:24Z", "symbol": "MBLY", "provider": "Stooq", "ok": false, "ms": 423}
+{"ts": "2026-12-18T10:19:25Z", "symbol": "MBLY", "provider": "Stooq", "ok": false, "ms": 287}
+{"ts": "2026-12-18T10:19:25Z", "symbol": "MBLY", "provider": "Yahoo Finance", "ok": true, "ms": 129}
+{"ts": "2026-12-18T10:19:25Z", "symbol": "MNDY", "provider": "Tiingo", "ok": false, "ms": 49}
+{"ts": "2026-12-18T10:19:26Z", "symbol": "MNDY", "provider": "Stooq", "ok": false, "ms": 303}
+{"ts": "2026-12-18T10:19:27Z", "symbol": "MNDY", "provider": "Stooq", "ok": false, "ms": 291}
+{"ts": "2026-12-18T10:19:28Z", "symbol": "MNDY", "provider": "Yahoo Finance", "ok": true, "ms": 150}
+{"ts": "2026-12-18T10:19:28Z", "symbol": "WIX", "provider": "Tiingo", "ok": false, "ms": 52}
+{"ts": "2026-12-18T10:19:29Z", "symbol": "WIX", "provider": "Stooq", "ok": false, "ms": 285}
+{"ts": "2026-12-18T10:19:30Z", "symbol": "WIX", "provider": "Stooq", "ok": false, "ms": 472}
+{"ts": "2026-12-18T10:19:30Z", "symbol": "WIX", "provider": "Yahoo Finance", "ok": true, "ms": 130}
+{"ts": "2026-12-18T10:19:30Z", "symbol": "TTWO", "provider": "Tiingo", "ok": false, "ms": 56}
+{"ts": "2026-12-18T10:19:31Z", "symbol": "TTWO", "provider": "Stooq", "ok": false, "ms": 444}
+{"ts": "2026-12-18T10:19:33Z", "symbol": "TTWO", "provider": "Stooq", "ok": false, "ms": 386}
+{"ts": "2026-12-18T10:19:33Z", "symbol": "TTWO", "provider": "Yahoo Finance", "ok": true, "ms": 152}
+{"ts": "2026-12-18T10:19:33Z", "symbol": "DASH", "provider": "Tiingo", "ok": false, "ms": 52}
+{"ts": "2026-12-18T10:19:34Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 326}
+{"ts": "2026-12-18T10:19:35Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 383}
+{"ts": "2026-12-18T10:19:35Z", "symbol": "DASH", "provider": "Yahoo Finance", "ok": true, "ms": 138}
