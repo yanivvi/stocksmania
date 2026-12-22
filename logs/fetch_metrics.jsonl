@@ -12688,3 +12688,7 @@
 {"ts": "2026-12-22T10:59:47Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 393}
 {"ts": "2026-12-22T10:59:48Z", "symbol": "DASH", "provider": "Stooq", "ok": false, "ms": 412}
 {"ts": "2026-12-22T10:59:48Z", "symbol": "DASH", "provider": "Yahoo Finance", "ok": true, "ms": 131}
+{"ts": "2026-12-22T15:16:20Z", "symbol": "ET", "provider": "Tiingo", "ok": true, "ms": 353}
+{"ts": "2026-12-22T15:16:22Z", "symbol": "LNG", "provider": "Tiingo", "ok": true, "ms": 319}
+{"ts": "2026-12-22T15:16:23Z", "symbol": "TRGP", "provider": "Tiingo", "ok": true, "ms": 305}
+{"ts": "2026-12-22T15:16:23Z", "symbol": "WMB", "provider": "Tiingo", "ok": true, "ms": 277}
